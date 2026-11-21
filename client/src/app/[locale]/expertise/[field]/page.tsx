@@ -420,7 +420,7 @@ export default async function ExpertisePage({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(640px 340px at 50% 115%, rgba(37, 99, 235, 0.35), transparent 70%)",
+              "radial-gradient(640px 340px at 50% 115%, rgba(124, 58, 237, 0.35), transparent 70%)",
             pointerEvents: "none",
           },
         }}
@@ -472,11 +472,11 @@ export default async function ExpertisePage({
                   width: { xs: "100%", sm: "auto" },
                   maxWidth: 360,
                   color: palette.white,
-                  borderColor: "rgba(255,255,255,0.28)",
+                  borderColor: "rgba(255, 255, 255,0.28)",
                   "@media (hover: hover)": {
                     "&:hover": {
                       borderColor: palette.white,
-                      backgroundColor: "rgba(255,255,255,0.08)",
+                      backgroundColor: "rgba(255, 255, 255,0.08)",
                     },
                   },
                 }}

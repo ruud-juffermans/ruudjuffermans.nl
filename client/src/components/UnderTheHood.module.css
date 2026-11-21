@@ -11,8 +11,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(760px 400px at 85% 10%, rgba(37, 99, 235, 0.22), transparent 65%),
-    radial-gradient(560px 380px at 8% 90%, rgba(96, 165, 250,0.1), transparent 60%);
+    radial-gradient(760px 400px at 85% 10%, rgba(124, 58, 237, 0.22), transparent 65%),
+    radial-gradient(560px 380px at 8% 90%, rgba(167, 139, 250,0.1), transparent 60%);
   pointer-events: none;
 }
 
@@ -22,7 +22,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(334deg, #6b97f7, #2563eb, #13b6f7);
+  background: linear-gradient(334deg, #9f7aea, #7c3aed, #d946ef);
   background-size: 180% 180%;
   animation: gradient-animation 6s ease infinite;
   opacity: 0.08;
@@ -104,7 +104,7 @@
 }
 
 .toggleBtnActive {
-  background: #2563eb;
+  background: #7c3aed;
   color: #ffffff;
 }
 
@@ -175,7 +175,7 @@
   font-family: var(--font-body), "Segoe UI", sans-serif;
   font-size: 15px;
   font-weight: 600;
-  color: #a6c8f7;
+  color: #cdbdf9;
   text-decoration: none;
   transition: gap 0.2s ease, color 0.2s ease;
 }
@@ -204,11 +204,11 @@
   margin-top: 0;
   font-size: 14px;
   font-weight: 500;
-  color: rgba(166, 200, 247, 0.55);
+  color: rgba(205, 189, 249, 0.55);
 }
 
 .allLinkQuiet:hover {
-  color: #a6c8f7;
+  color: #cdbdf9;
 }
 
 .feature {
@@ -232,9 +232,9 @@
   border-radius: 9px;
   display: grid;
   place-items: center;
-  background: rgba(96, 165, 250,0.12);
-  color: #60a5fa;
-  border: 1px solid rgba(96, 165, 250,0.25);
+  background: rgba(167, 139, 250,0.12);
+  color: #a78bfa;
+  border: 1px solid rgba(167, 139, 250,0.25);
 }
 
 .feature h3 {
@@ -271,7 +271,7 @@
   background: conic-gradient(
     from 0deg,
     transparent 0 78%,
-    rgba(96, 165, 250,0.9) 88%,
+    rgba(167, 139, 250,0.9) 88%,
     transparent 96%
   );
   animation: hoodBeamSpin 4.5s linear infinite;
@@ -351,7 +351,7 @@
 }
 
 .tokKey {
-  color: #a6c8f7;
+  color: #cdbdf9;
 }
 .tokStr {
   color: #ffe099;
@@ -364,7 +364,7 @@
 }
 
 .added {
-  background: rgba(96, 165, 250,0.1);
+  background: rgba(167, 139, 250,0.1);
   animation: hoodLineIn 0.4s ease-out both, hoodDiffPulse 2.4s ease-in-out infinite;
   animation-delay: calc(var(--i) * 90ms), 1s;
 }
@@ -372,10 +372,10 @@
 @keyframes hoodDiffPulse {
   0%,
   100% {
-    background: rgba(96, 165, 250,0.08);
+    background: rgba(167, 139, 250,0.08);
   }
   50% {
-    background: rgba(96, 165, 250,0.18);
+    background: rgba(167, 139, 250,0.18);
   }
 }
 
@@ -402,7 +402,7 @@
 }
 
 .tools span:hover {
-  border-color: #60a5fa;
+  border-color: #a78bfa;
   color: #ffffff;
   transform: translateY(-2px);
 }
@@ -455,7 +455,7 @@
     background: rgba(255, 255, 255, 0.05);
   }
   .toggleBtnActive {
-    background: #2563eb;
-    border-color: #2563eb;
+    background: #7c3aed;
+    border-color: #7c3aed;
   }
 }

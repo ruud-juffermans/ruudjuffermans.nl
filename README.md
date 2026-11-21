@@ -9,6 +9,15 @@ for a fixed-price package" to "hire me for your team".
 
 [![Homepage](docs/screenshot.png)](https://ruudjuffermans.nl)
 
+> **AI engineer edition** (branch `ai-engineer`). The same site as `main`,
+> repositioned for AI engineering roles with purple as the main colour: the
+> hero, meta copy and structured data lead with AI; the "What I do" slides,
+> the homepage projects, `/projects`, the expertise pages and the About skills
+> put the AI work (digital twin, strafrecht RAG) first and the data platforms
+> second. Experience, projects and results are unchanged from `main` — the
+> copy is re-angled, nothing is added. The orange `analyst` branch is the
+> data-analyst / BI edition.
+
 ## What changed from the freelance site
 
 - **No services or packages.** The six priced packages, their detail pages,

@@ -15,10 +15,10 @@ const ABS = {
 
 // ── Scheme-specific color tokens (switch via data-mui-color-scheme) ─────────
 // Light mode: warm cream background (EXAMPLE_LANDING palette: bg #f6f3eb,
-// warm #ecead4, deep #e0ddc7), deep blue primary. The border / divider /
+// warm #ecead4, deep #e0ddc7), deep purple primary. The border / divider /
 // light-gray tiers are warmed to match — cool slate hairlines look dirty
 // on cream.
-// Dark mode: near-black background with a slight blue cast, softened blue primary
+// Dark mode: near-black background with a slight blue cast, softened purple primary
 const LIGHT = {
   bg: "#f6f3eb",
   surface: "#ecead4",
@@ -38,16 +38,16 @@ const LIGHT = {
   gray700: "#334155",
   gray800: "#1E293B",
   gray900: "#0F172A",
-  red: "#2563eb",
-  redHover: "#1d4ed8",
-  redLight: "#60a5fa",
-  redMuted: "rgba(37, 99, 235, 0.10)",
-  redGlow: "rgba(37, 99, 235, 0.22)",
+  red: "#7c3aed",
+  redHover: "#6d28d9",
+  redLight: "#a78bfa",
+  redMuted: "rgba(124, 58, 237, 0.10)",
+  redGlow: "rgba(124, 58, 237, 0.22)",
   // Text on accent-filled surfaces (contained buttons). White passes on the
-  // deep light-mode blue; the pale dark-mode blue needs dark ink (WCAG AA).
+  // deep light-mode purple; the pale dark-mode purple needs dark ink (WCAG AA).
   onRed: "#FFFFFF",
   // Second accent, for emphasis only (overlines, one highlighted phrase, the
-  // availability light). Blue stays the colour of everything clickable.
+  // availability light). Purple stays the colour of everything clickable.
   // #b93c0a clears WCAG 4.5:1 on bg, surface and surfaceElevated.
   accent: "#b93c0a",
   accentMuted: "rgba(185, 60, 10, 0.10)",
@@ -75,11 +75,11 @@ const DARK = {
   gray700: "#DBE3EE",
   gray800: "#E8EDF5",
   gray900: "#F4F7FB",
-  red: "#60a5fa",
-  redHover: "#93c5fd",
-  redLight: "#bfdbfe",
-  redMuted: "rgba(147, 197, 253, 0.14)",
-  redGlow: "rgba(147, 197, 253, 0.30)",
+  red: "#a78bfa",
+  redHover: "#c4b5fd",
+  redLight: "#ddd6fe",
+  redMuted: "rgba(196, 181, 253, 0.14)",
+  redGlow: "rgba(196, 181, 253, 0.30)",
   onRed: "#0A0F1C",
   accent: "#fb923c",
   accentMuted: "rgba(251, 146, 60, 0.14)",
@@ -384,12 +384,12 @@ const theme = createTheme({
         containedPrimary: {
           backgroundColor: "var(--app-red)",
           color: "var(--app-on-red)",
-          boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 1px 2px rgba(11,17,32,0.12)",
+          boxShadow: "inset 0 1px 0 rgba(255, 255, 255,0.18), 0 1px 2px rgba(11, 17, 32,0.12)",
           "@media (hover: hover)": {
             "&:hover": {
               backgroundColor: "var(--app-red-hover)",
               transform: "translateY(-1px)",
-              boxShadow: `inset 0 1px 0 rgba(255,255,255,0.18), 0 10px 28px var(--app-red-glow)`,
+              boxShadow: `inset 0 1px 0 rgba(255, 255, 255,0.18), 0 10px 28px var(--app-red-glow)`,
             },
           },
         },
@@ -448,7 +448,7 @@ const theme = createTheme({
           },
           // Faint top highlight gives surfaces a machined, layered feel in dark mode
           "[data-mui-color-scheme='dark'] &": {
-            backgroundImage: "linear-gradient(rgba(255,255,255,0.025), rgba(255,255,255,0))",
+            backgroundImage: "linear-gradient(rgba(255, 255, 255,0.025), rgba(255, 255, 255,0))",
           },
         },
       },

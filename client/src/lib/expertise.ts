@@ -3,13 +3,13 @@
 // translation namespace under `key`; `projects` lists the case studies that
 // belong to the field, in the order the page shows them.
 export const EXPERTISE_FIELDS = {
-  "data-engineering": {
-    key: "data",
-    projects: ["open-data-warehouse", "ov-streaming-pipeline"],
-  },
   "ai-engineering": {
     key: "ai",
     projects: ["digital-twin", "strafrecht-rag"],
+  },
+  "data-engineering": {
+    key: "data",
+    projects: ["open-data-warehouse", "ov-streaming-pipeline"],
   },
 } as const;
 

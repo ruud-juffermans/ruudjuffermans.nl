@@ -89,36 +89,11 @@ export default async function Home({
 
   const servicesList = [
     {
-      key: "analytics",
-      label: t("services.service1Title"),
-      title: t("services.slides.data.title"),
-      subtitle: t("services.slides.data.subtitle"),
-      slideLabel: `${t("services.carousel.slide", { index: 1, total: 2 })}: ${t("services.service1Title")}`,
-      learnMore: t("services.slides.data.learnMore"),
-      href: { pathname: "/expertise/[field]", params: { field: "data-engineering" } } as const,
-      // Built from the draw.io export with scripts/drawio-to-web.mjs.
-      visual: {
-        image: {
-          src: "/images/data-engineering.svg",
-          alt: t("services.slides.data.diagramAlt"),
-          width: 1010,
-          height: 881,
-        },
-        // The same subject as one node, low and wide, for phones.
-        mobileImage: {
-          src: "/images/data-engineering-mobile.svg",
-          alt: t("services.slides.data.mobileDiagramAlt"),
-          width: 420,
-          height: 110,
-        },
-      },
-    },
-    {
       key: "ai",
-      label: t("services.service2Title"),
+      label: t("services.service1Title"),
       title: t("services.slides.ai.title"),
       subtitle: t("services.slides.ai.subtitle"),
-      slideLabel: `${t("services.carousel.slide", { index: 2, total: 2 })}: ${t("services.service2Title")}`,
+      slideLabel: `${t("services.carousel.slide", { index: 1, total: 2 })}: ${t("services.service1Title")}`,
       learnMore: t("services.slides.ai.learnMore"),
       href: { pathname: "/expertise/[field]", params: { field: "ai-engineering" } } as const,
       // Built from the draw.io export with scripts/drawio-to-web.mjs.
@@ -135,6 +110,31 @@ export default async function Home({
           alt: t("services.slides.ai.mobileDiagramAlt"),
           width: 420,
           height: 132,
+        },
+      },
+    },
+    {
+      key: "analytics",
+      label: t("services.service2Title"),
+      title: t("services.slides.data.title"),
+      subtitle: t("services.slides.data.subtitle"),
+      slideLabel: `${t("services.carousel.slide", { index: 2, total: 2 })}: ${t("services.service2Title")}`,
+      learnMore: t("services.slides.data.learnMore"),
+      href: { pathname: "/expertise/[field]", params: { field: "data-engineering" } } as const,
+      // Built from the draw.io export with scripts/drawio-to-web.mjs.
+      visual: {
+        image: {
+          src: "/images/data-engineering.svg",
+          alt: t("services.slides.data.diagramAlt"),
+          width: 1010,
+          height: 881,
+        },
+        // The same subject as one node, low and wide, for phones.
+        mobileImage: {
+          src: "/images/data-engineering-mobile.svg",
+          alt: t("services.slides.data.mobileDiagramAlt"),
+          width: 420,
+          height: 110,
         },
       },
     },
@@ -184,9 +184,9 @@ export default async function Home({
       github: "https://github.com/datavakwerk/digital-twin",
       live: TWIN_LIVE_URL,
     },
+    { key: "strafrecht-rag", github: "https://github.com/datavakwerk/strafrecht-rag" },
     { key: "open-data-warehouse", github: "https://github.com/datavakwerk/nl-vehicle-warehouse" },
     { key: "ov-streaming-pipeline", github: "https://github.com/datavakwerk/ov-streaming-pipeline" },
-    { key: "strafrecht-rag", github: "https://github.com/datavakwerk/strafrecht-rag" },
   ].map(({ key, github, live }: { key: string; github: string; live?: string }) => ({
     key,
     github,
@@ -247,7 +247,7 @@ export default async function Home({
           "@id": `${SITE_URL}/#person`,
           name: "Ruud Juffermans",
           url: SITE_URL,
-          jobTitle: "Data Engineer",
+          jobTitle: "AI Engineer",
           description: t("metaDescription"),
           image: `${SITE_URL}/images/ruud-juffermans-portrait.jpg`,
           address: { "@type": "PostalAddress", addressLocality: "Amsterdam", addressCountry: "NL" },
@@ -365,14 +365,14 @@ export default async function Home({
                     backgroundColor: "#FFFFFF",
                     color: "#0F172A",
                     borderColor: "#FFFFFF",
-                    boxShadow: "0 1px 2px rgba(11,17,32,0.12)",
+                    boxShadow: "0 1px 2px rgba(11, 17, 32,0.12)",
                     "@media (hover: hover)": {
                       "&:hover": {
                         backgroundColor: "#FFFFFF",
                         borderColor: "var(--app-red)",
                         color: "var(--app-red)",
                         transform: "translateY(-1px)",
-                        boxShadow: "0 10px 28px rgba(11,17,32,0.14)",
+                        boxShadow: "0 10px 28px rgba(11, 17, 32,0.14)",
                       },
                     },
                   }}
@@ -389,20 +389,20 @@ export default async function Home({
       </Box>
 
       {/* What I do — deep brand-dark band with a soft dot grid; a two-slide
-          slideshow (data engineering, AI & GenAI), each slide with its own
+          slideshow (AI & GenAI, data engineering), each slide with its own
           heading and intro on the left and its diagram right. The band's
           overflow: hidden crops the data slide's diagram at its bottom edge. */}
       <Box
         sx={{
           py: { xs: 10, md: 13 },
-          backgroundColor: "#0D2242",
+          backgroundColor: "#1f1442",
           position: "relative",
           overflow: "hidden",
           "&::before": {
             content: '""',
             position: "absolute",
             inset: 0,
-            backgroundImage: "radial-gradient(rgba(166, 200, 247, 0.16) 1px, transparent 1px)",
+            backgroundImage: "radial-gradient(rgba(205, 189, 249, 0.16) 1px, transparent 1px)",
             backgroundSize: "26px 26px",
             maskImage: "radial-gradient(ellipse 70% 90% at 70% 50%, #000, transparent 75%)",
             WebkitMaskImage:
@@ -578,7 +578,7 @@ export default async function Home({
                           mb: 2,
                           "[data-mui-color-scheme='dark'] &": {
                             backgroundColor: palette.navy,
-                            color: "#a6c8f7",
+                            color: "#cdbdf9",
                           },
                         }}
                       >
@@ -713,7 +713,7 @@ export default async function Home({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(640px 340px at 50% 115%, rgba(37, 99, 235, 0.35), transparent 70%)",
+              "radial-gradient(640px 340px at 50% 115%, rgba(124, 58, 237, 0.35), transparent 70%)",
             pointerEvents: "none",
           },
         }}
@@ -767,11 +767,11 @@ export default async function Home({
                   width: { xs: "100%", sm: "auto" },
                   maxWidth: 360,
                   color: palette.white,
-                  borderColor: "rgba(255,255,255,0.28)",
+                  borderColor: "rgba(255, 255, 255,0.28)",
                   "@media (hover: hover)": {
                     "&:hover": {
                       borderColor: palette.white,
-                      backgroundColor: "rgba(255,255,255,0.08)",
+                      backgroundColor: "rgba(255, 255, 255,0.08)",
                     },
                   },
                 }}

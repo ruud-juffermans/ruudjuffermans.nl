@@ -1,9 +1,9 @@
 {
   "site": {
-    "title": "Ruud Juffermans — Data engineering & AI",
+    "title": "Ruud Juffermans — AI engineering",
     "titleTemplate": "%s | Ruud Juffermans",
-    "description": "Data engineer met een achtergrond bij het Nederlands Lucht- en Ruimtevaartcentrum en de Politie. Ik bouw de datafundamenten waar rapportage en AI op draaien — gemodelleerd, getest en gedocumenteerd.",
-    "siteName": "Ruud Juffermans — Data engineering & AI"
+    "description": "AI engineer met een achtergrond in data engineering bij het Nederlands Lucht- en Ruimtevaartcentrum en de Politie. Ik bouw AI-systemen die antwoorden met bronnen, eerlijk weigeren en bij elke wijziging geëvalueerd worden — op een datafundament dat klopt.",
+    "siteName": "Ruud Juffermans — AI engineering"
   },
   "common": {
     "cta": "Neem contact op",
@@ -37,13 +37,13 @@
     "contact": "Contact"
   },
   "home": {
-    "metaTitle": "Ruud Juffermans — Data engineering & AI",
-    "metaDescription": "Data engineer met een achtergrond bij het NLR en de Politie. Portfolio met open projecten — een dbt-warehouse, een Kafka-streamingpipeline en een RAG-systeem — plus artikelen over hoe ik werk.",
+    "metaTitle": "Ruud Juffermans — AI engineering",
+    "metaDescription": "AI engineer met een achtergrond in data engineering bij het NLR en de Politie. Portfolio met open projecten — een LangGraph-agent met guardrails en evals, een RAG-systeem over Nederlandse rechtspraak en de dataplatformen eronder — plus artikelen over hoe ik werk.",
     "hero": {
-      "eyebrow": "Data engineering & AI",
-      "title": "Ik bouw full-stack oplossingen met moderne technologieën en volgens best practices",
-      "titleHighlight": "best practices",
-      "subtitle": "Data & AI engineer met ervaring bij NLR en de Politie. Gemodelleerde warehouses, geteste pipelines en AI-systemen in een omgeving waar zorgvuldig omgaan met vertrouwelijke en privacygevoelige data essentieel is.",
+      "eyebrow": "AI engineering",
+      "title": "Ik bouw AI-systemen die je kunt controleren — met bronnen, guardrails en evaluatie",
+      "titleHighlight": "die je kunt controleren",
+      "subtitle": "AI engineer met een achtergrond in data engineering bij NLR en de Politie. Ik bouw RAG-systemen en agents die hun bronnen noemen, weigeren als die er niet zijn en alleen handelen na goedkeuring — in een omgeving waar zorgvuldig omgaan met vertrouwelijke en privacygevoelige data essentieel is.",
       "ctaPrimary": "Neem contact op",
       "ctaSecondary": "Bekijk de projecten",
       "toolsLabel": "Dagelijks aan het werk met technologie zoals"
@@ -56,21 +56,21 @@
       "slides": {
         "data": {
           "title": "Data engineering.",
-          "subtitle": "Ik ontwerp schaalbare data-oplossingen met robuuste ETL-ingestie, datamodellering, gedistribueerde verwerking en infrastructuur die kan omgaan met veranderende schema’s",
+          "subtitle": "AI staat op data. Ik bouw de platformen eronder: robuuste ingestie, orkestratie, datamodellering en geteste pipelines die kunnen omgaan met veranderende schema’s en groeiende volumes.",
           "diagramAlt": "Architectuur van een dataplatform in vijf lagen: bronnen, ingestie, opslag (raw, curated, consumption), verwerking en levering, met orkestratie, governance en observability & kosten over alle lagen heen.",
           "mobileDiagramAlt": "Een staging-laag met twee inkomende datastromen en één uitgaande.",
           "learnMore": "Meer over mij als Data Engineering"
         },
         "ai": {
           "title": "AI engineering",
-          "subtitle": "Ik bouw AI-systemen voor productie met sterke focus op dataprivacy, traceerbaarheid, evaluatie en betrouwbaarheid. Ik bouw AI-systemen voor productie met sterke focus op dataprivacy, traceerbaarheid, evaluatie en betrouwbaarheid.",
+          "subtitle": "Ik bouw AI-systemen voor productie — RAG en agents — met sterke focus op dataprivacy, traceerbaarheid, guardrails en evaluatie bij elke wijziging.",
           "diagramAlt": "Architectuur van een AI-agentsysteem: een input-gateway met authenticatie en input-guardrails, een orchestrator-agent die taken plant en verdeelt over gespecialiseerde agents, een toollaag (functies en MCP), geheugen en kennis (vector store / RAG), output-guardrails met een mens in de lus en een kritische controlelus, en daaromheen observability en governance.",
           "mobileDiagramAlt": "Een LLM met een inkomende vraag en een uitgaand antwoord.",
           "learnMore": "Meer over mij als AI Engineering"
         }
       },
-      "service1Title": "Data engineering",
-      "service2Title": "AI & GenAI",
+      "service1Title": "AI & GenAI",
+      "service2Title": "Data engineering",
       "flow": {
         "ai": {
           "src1": "Documenten",
@@ -91,7 +91,7 @@
     "experience": {
       "eyebrow": "Ervaring",
       "title": "Waar ik dit eerder deed",
-      "subtitle": "Werken met gevoelige data, complexe data en mensen zonder technische achtergrond. Drie plekken waar ik ervaring heb opgedaan.",
+      "subtitle": "Werken met gevoelige data, complexe data en mensen zonder technische achtergrond — de drie dingen die een AI-systeem goed moet doen. Drie plekken waar ik die ervaring heb opgedaan.",
       "photoAlt": "Ruud Juffermans presenteren.",
       "items": [
         {
@@ -120,13 +120,13 @@
       "title": "In een omgevingen waar privacy en vertrouwelijkheid essentieel zijn",
       "subtitle": "Vier gewoontes en principes die ik belangrijk vind in mijn werk",
       "card1Title": "Een sterk fundament",
-      "card1Body": "Mijn achtergrond in data-architectuur en analyse heeft me geleerd dat goede oplossingen beginnen bij een goed begrip van data, structuur en het onderliggende probleem.",
+      "card1Body": "De meeste AI-projecten stranden op de data, niet op het model. Mijn achtergrond in data-architectuur en analyse heeft me geleerd te beginnen bij de data, de structuur en het onderliggende probleem — en daarna pas te bouwen wat erbovenop komt.",
       "card2Title": "Gewend aan strenge kaders",
       "card2Body": "Bij de politie en in de luchtvaart heb ik ervaren wat werken binnen strenge kaders betekent. Zorgvuldig omgaan met informatie, privacy en veiligheid is voor mij vanzelfsprekend.",
       "card3Title": "Heldere communicatie",
       "card3Body": "Sinds 2020 geef ik via Udemy technische trainingen aan mensen zonder technische achtergrond. Goede communicatie begint bij begrijpen wie je tegenover je hebt.",
-      "card4Title": "Testen en documentatie",
-      "card4Body": "AI maakt ontwikkelen sneller, tests, documentatie en controleerbare oplossingen maken het verschil tussen een prototype en iets waarop een organisatie kan vertrouwen."
+      "card4Title": "Evaluatie en documentatie",
+      "card4Body": "AI maakt ontwikkelen sneller; evals, tests, documentatie en controleerbare antwoorden maken het verschil tussen een demo en iets waarop een organisatie kan vertrouwen."
     },
     "underhood": {
       "eyebrow": "Portfolio",
@@ -144,6 +144,18 @@
           "f2Body": "Een bericht namens mij opstellen is hoog risico: de graaf onderbreekt, zet het in de wachtrij voor mijn goedkeuring en meldt de bezoeker dat het op beoordeling wacht.",
           "f3Title": "Evaluaties bewaken elke wijziging",
           "f3Body": "Twee gelabelde datasets tegen de echte agent — toolselectie ≥ 95%, taakvoltooiing ≥ 90% — met failure injection om te bewijzen dat de retries standhouden."
+        },
+        "strafrecht-rag": {
+          "toggle": "Strafrecht AI RAG",
+          "title": "Vragen stellen aan rechtspraak — mét bronnen",
+          "sub": "RAG-systeem over rechterlijke uitspraken: semantisch zoeken door uitspraken, antwoorden geformuleerd door een LLM, en elke bewering herleidbaar naar de ECLI waar ze vandaan komt.",
+          "codeNote": "geen bron, geen antwoord",
+          "f1Title": "Bronvermelding standaard",
+          "f1Body": "Elk antwoord draagt zijn ECLI-verwijzingen — van bewering terug naar de onderliggende passage.",
+          "f2Title": "Eerlijk weigeren",
+          "f2Body": "Geen relevante passage gevonden betekent geen antwoord. Het systeem verzint geen jurisprudentie.",
+          "f3Title": "Geëvalueerde retrieval",
+          "f3Body": "Retrievalkwaliteit gemeten tegen een testset met LangFuse-tracing — geen demo die één keer goed ging."
         },
         "open-data-warehouse": {
           "toggle": "Open data warehouse",
@@ -168,18 +180,6 @@
           "f2Body": "Vertraging per lijn en station in vensters van vijf minuten — ook correct bij late en dubbele events.",
           "f3Title": "Live dashboard",
           "f3Body": "Een Streamlit-kaart met actuele vertragingen, rechtstreeks uit de stream."
-        },
-        "strafrecht-rag": {
-          "toggle": "Strafrecht AI RAG",
-          "title": "Vragen stellen aan rechtspraak — mét bronnen",
-          "sub": "RAG-systeem over rechterlijke uitspraken: semantisch zoeken door uitspraken, antwoorden geformuleerd door een LLM, en elke bewering herleidbaar naar de ECLI waar ze vandaan komt.",
-          "codeNote": "geen bron, geen antwoord",
-          "f1Title": "Bronvermelding standaard",
-          "f1Body": "Elk antwoord draagt zijn ECLI-verwijzingen — van bewering terug naar de onderliggende passage.",
-          "f2Title": "Eerlijk weigeren",
-          "f2Body": "Geen relevante passage gevonden betekent geen antwoord. Het systeem verzint geen jurisprudentie.",
-          "f3Title": "Geëvalueerde retrieval",
-          "f3Body": "Retrievalkwaliteit gemeten tegen een testset met LangFuse-tracing — geen demo die één keer goed ging."
         }
       },
       "live": "Probeer hem live"
@@ -191,20 +191,20 @@
     },
     "cta": {
       "title": "Laten we eens kennismaken",
-      "subtitle": "Op zoek naar iemand voor een data- of AI-vraagstuk? Of gewoon benieuwd of we iets voor elkaar kunnen betekenen?",
+      "subtitle": "Op zoek naar een AI engineer voor je team? Of gewoon benieuwd of we iets voor elkaar kunnen betekenen?",
       "primary": "Neem contact op",
       "secondary": "Connect op LinkedIn"
     }
   },
   "about": {
-    "metaTitle": "Over mij — data engineer met een achtergrond bij NLR en de Politie",
-    "metaDescription": "Data engineer en AI-bouwer, met 241 Udemy-cursisten en een 4.2-rating. Ontwierp en bouwde een dataplatform bij het Nederlands Lucht- en Ruimtevaartcentrum en zette datagedreven werken op bij de Politie Noord-Holland. Open voor een nieuwe rol.",
+    "metaTitle": "Over mij — AI engineer met een data-achtergrond bij NLR en de Politie",
+    "metaDescription": "AI engineer met een achtergrond in data engineering, 241 Udemy-cursisten en een 4.2-rating. Bouwt RAG-systemen en agents met guardrails en evaluatie; ontwierp en bouwde een dataplatform bij het Nederlands Lucht- en Ruimtevaartcentrum en zette datagedreven werken op bij de Politie Noord-Holland. Open voor een nieuwe rol.",
     "eyebrow": "Over mij",
     "name": "Ruud Juffermans",
     "portraitAlt": "Portret van Ruud Juffermans",
     "intro1": "Bij de Politie Eenheid Noord-Holland zette ik datagedreven werken op in een team waar dat nog niet bestond. Ik bracht de databronnen in kaart, bouwde pipelines in Python en SQL, ontwierp de datamodellen en leverde rapportages op waar rechercheurs en leidinggevenden direct mee sturen. Dat gebeurt onder strikte eisen aan privacy en informatiebeveiliging, met data waarbij een verkeerde conclusie echte gevolgen heeft.",
     "intro2": "Daarvoor werkte ik als data engineer bij het Nederlands Lucht- en Ruimtevaartcentrum aan COMPASS, een EU-project rond digitale productpaspoorten. Ik leidde de requirements engineering met partners uit heel Europa, maakte de architectuurkeuzes voor het dataplatform en bouwde de MVP in een internationaal Agile-team. Mijn opleiding Business Data Management legde daar de basis voor: datamodellering, datawarehousing en BI.",
-    "intro3": "Naast mijn werk maakte ik vier jaar lang cursussen op Udemy over Python, SQL en full-stack development. Complexe techniek uitleggen aan mensen zonder technische achtergrond is daar het hele vak — en het is ook wat een data engineer in een team het grootste deel van de dag doet. Dezelfde nieuwsgierigheid bracht me bij AI: RAG, agents en retrieval-evaluatie, uitgewerkt in de projecten op deze site. Ik zoek nu een team waar ik dat datafundament en die AI-laag samen kan bouwen.",
+    "intro3": "Naast mijn werk maakte ik vier jaar lang cursussen op Udemy over Python, SQL en full-stack development. Complexe techniek uitleggen aan mensen zonder technische achtergrond is daar het hele vak — en het is ook wat een engineer in een team het grootste deel van de dag doet. Dezelfde nieuwsgierigheid bracht me bij AI: RAG, agents, guardrails en retrieval-evaluatie, uitgewerkt in de projecten op deze site. Ik zoek nu een rol als AI engineer, in een team waar ik AI-systemen kan bouwen op een datafundament dat ik zelf weet te leggen.",
     "pullQuote": "Ik heb gezien wat er gebeurt als data en AI wél werken — en wat er gebeurt als het fundament ontbreekt.",
     "expertiseTitle": "Expertise",
     "skills": {
@@ -247,7 +247,7 @@
       }
     ],
     "timelineEyebrow": "Mijn pad",
-    "timelineTitle": "Van boekhouding naar data",
+    "timelineTitle": "Van boekhouding naar data en AI",
     "timeline": [
       {
         "year": "2017",
@@ -298,10 +298,10 @@
     "fields": {
       "data": {
         "metaTitle": "Data engineering — warehouses, pipelines en streaming",
-        "metaDescription": "Hoe ik data engineering aanpak: gemodelleerde warehouses, geteste pipelines en streaming — met de ervaring bij NLR en de Politie en de projecten die het laten zien.",
+        "metaDescription": "Het datafundament onder mijn AI-werk: gemodelleerde warehouses, geteste pipelines en streaming — met de ervaring bij NLR en de Politie en de projecten die het laten zien.",
         "eyebrow": "Data engineering",
-        "title": "Van losse bronnen naar één warehouse dat klopt",
-        "intro": "Ik breng bronnen samen in een gemodelleerd, getest data warehouse: pipelines die elke dag draaien, cijfers die voor elke afdeling hetzelfde zijn, en rapportage die niemand meer met de hand in elkaar hoeft te zetten.",
+        "title": "Het datafundament waar AI op staat",
+        "intro": "De meeste AI-projecten stranden op de data, niet op het model. Ik breng bronnen samen in een gemodelleerd, getest datawarehouse: pipelines die elke dag draaien, cijfers die voor elke afdeling hetzelfde zijn, en data waar je een AI-systeem op kunt bouwen.",
         "intro2": "Dat werk deed ik als data engineer bij het Nederlands Lucht- en Ruimtevaartcentrum en als data-analist bij de Politie Noord-Holland — twee omgevingen waar een verkeerd cijfer echte gevolgen heeft. De projecten op deze site laten dezelfde aanpak zien, met de code in de openbaarheid.",
         "approachTitle": "Wat een team van mij kan verwachten",
         "approach": [
@@ -325,13 +325,13 @@
         "experienceTitle": "Waar ik dit deed",
         "experience": [
           {
-            "period": "2024",
+            "period": "2025",
             "role": "Data Specialist - Cryptocurrency",
             "org": "Politie Noord-Holland",
             "body": "Data-analyse en automatisering binnen het strafrecht, onder harde eisen aan privacy en informatiebeveiliging. Pipelines waarin privacy by design het uitgangspunt is, niet een bijlage."
           },
           {
-            "period": "2023",
+            "period": "2024",
             "role": "Data Engineer",
             "org": "Nederlands Lucht- en Ruimtevaartcentrum (NLR)",
             "body": "Uiteenlopende dataprojecten in een onderzoeksomgeving waar de cijfers worden nagerekend — en waar de pipelines erachter dat moeten kunnen dragen."
@@ -397,13 +397,13 @@
         "experienceTitle": "Waar ik dit deed",
         "experience": [
           {
-            "period": "2024",
+            "period": "2025",
             "role": "Data Specialist - Cryptocurrency",
             "org": "Politie Noord-Holland",
             "body": "AI en automatisering toegepast binnen het strafrecht — waar vertrouwelijke en privacygevoelige data de norm is en elke uitkomst herleidbaar moet zijn."
           },
           {
-            "period": "2023",
+            "period": "2024",
             "role": "Data Engineer",
             "org": "Nederlands Lucht- en Ruimtevaartcentrum (NLR)",
             "body": "Het datafundament gebouwd waar AI-toepassingen op moeten staan: schone, gemodelleerde en geteste data in een onderzoeksomgeving."
@@ -443,10 +443,10 @@
   },
   "contact": {
     "metaTitle": "Contact — Ruud Juffermans",
-    "metaDescription": "Neem contact op met Ruud Juffermans over data engineering of AI, of om over een project van gedachten te wisselen.",
+    "metaDescription": "Neem contact op met Ruud Juffermans over AI engineering, of om over een project van gedachten te wisselen.",
     "eyebrow": "Contact",
     "title": "Laten we praten",
-    "subtitle": "Op zoek naar iemand voor een data- of AI-vraagstuk? Of gewoon benieuwd of we iets voor elkaar kunnen betekenen? Laat een bericht achter of neem direct contact op.",
+    "subtitle": "Op zoek naar een AI engineer voor je team? Of gewoon benieuwd of we iets voor elkaar kunnen betekenen? Laat een bericht achter of neem direct contact op.",
     "form": {
       "name": "Naam",
       "email": "E-mail",
@@ -471,11 +471,11 @@
     }
   },
   "projects": {
-    "metaTitle": "Projecten — Data & AI in de praktijk",
-    "metaDescription": "Eigen projecten waarin ik de complete keten bouw: van ruwe bron tot dashboard en werkende AI-toepassing, met de code in de openbaarheid.",
+    "metaTitle": "Projecten — AI engineering in de praktijk",
+    "metaDescription": "Eigen projecten waarin ik de complete keten bouw: een AI-agent en een RAG-systeem met guardrails en evaluatie, en de dataplatformen eronder — met de code in de openbaarheid.",
     "eyebrow": "Projecten",
     "title": "Wat ik bouw, en hoe",
-    "subtitle": "Eigen projecten waarin ik de complete keten bouw — van ruwe bron tot werkend dashboard of AI-toepassing, met de volledige aanpak en de code open en bloot, zodat je kunt zien hoe ik werk.",
+    "subtitle": "Eigen projecten waarin ik de complete keten bouw — AI-systemen met bronnen, guardrails en evaluatie, en de dataplatformen waar ze op staan. De volledige aanpak en de code zijn open en bloot, zodat je kunt zien hoe ik werk.",
     "view": "Bekijk project",
     "repoLabel": "Bekijk de code op GitHub",
     "empty": {
@@ -494,7 +494,7 @@
     "sections": [
       {
         "title": "1. Wie ben ik",
-        "content": "Ruud Juffermans, data engineer, gevestigd in Noord-Holland, Nederland. Dit is mijn persoonlijke portfoliosite. E-mail: ruudjuffermans@pm.me."
+        "content": "Ruud Juffermans, AI engineer, gevestigd in Noord-Holland, Nederland. Dit is mijn persoonlijke portfoliosite. E-mail: ruudjuffermans@pm.me."
       },
       {
         "title": "2. Welke gegevens verzamel ik",
@@ -527,12 +527,12 @@
     ]
   },
   "footer": {
-    "tagline": "Data engineering & AI",
+    "tagline": "AI engineering",
     "portraitAlt": "Portret van Ruud Juffermans",
     "siteHeading": "Site",
     "elsewhereHeading": "Elders",
     "newsletterHeading": "Nieuwsbrief",
-    "newsletterBody": "Ik heb een blog waar ik schrijf over onderwerpen zoals data engineering en AI. Schrijf je in en blijf op de hoogte.",
+    "newsletterBody": "Ik heb een blog waar ik schrijf over onderwerpen zoals AI engineering en data engineering. Schrijf je in en blijf op de hoogte.",
     "newsletterLabel": "E-mailadres",
     "newsletterPlaceholder": "jouw@email.nl",
     "newsletterSubmit": "Inschrijven",

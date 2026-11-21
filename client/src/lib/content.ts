@@ -17,6 +17,19 @@ export const CUSTOM_PROJECT_PAGES: ReadonlySet<string> = new Set([
 ]);
 const DEFAULT_LOCALE = routing.defaultLocale;
 
+// Listing order on /projects, llms.txt and the sitemap: the AI systems first,
+// then the data platforms underneath. Slugs not listed here sort after these.
+const PROJECT_ORDER = [
+  "digital-twin",
+  "strafrecht-rag",
+  "open-data-warehouse",
+  "ov-streaming-pipeline",
+];
+const orderOf = (slug: string) => {
+  const i = PROJECT_ORDER.indexOf(slug);
+  return i === -1 ? PROJECT_ORDER.length : i;
+};
+
 export interface ProjectStat {
   label: string;
   value: string;
@@ -70,7 +83,8 @@ export function getProjectItems(locale: Locale = DEFAULT_LOCALE): ProjectMeta[] 
       const { data } = matter(raw);
       return projectMetaFromFrontmatter(slug, data);
     })
-    .filter((p): p is ProjectMeta => p !== null);
+    .filter((p): p is ProjectMeta => p !== null)
+    .sort((a, b) => orderOf(a.slug) - orderOf(b.slug) || a.slug.localeCompare(b.slug));
 }
 
 function projectMetaFromFrontmatter(

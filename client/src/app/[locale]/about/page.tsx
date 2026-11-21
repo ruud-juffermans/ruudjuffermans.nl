@@ -30,8 +30,8 @@ export async function generateMetadata({
 
 // Every chip is backed by a project or an article on this site.
 const skills: Record<"data" | "ai" | "engineering", string[]> = {
+  ai: ["LLMs", "RAG", "AI agents", "LangGraph", "Guardrails", "Retrieval evaluation", "Document processing"],
   data: ["Data modeling", "Kimball / star schema", "dbt", "ELT pipelines", "Power BI"],
-  ai: ["LLMs", "RAG", "Retrieval evaluation", "Document processing", "AI agents"],
   engineering: ["Python", "SQL", "PostgreSQL", "Kafka", "Docker", "CI/CD", "Azure"],
 };
 
@@ -244,7 +244,7 @@ export default async function AboutPage({
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(640px 340px at 50% 115%, rgba(37, 99, 235, 0.35), transparent 70%)",
+              "radial-gradient(640px 340px at 50% 115%, rgba(124, 58, 237, 0.35), transparent 70%)",
             pointerEvents: "none",
           },
         }}
@@ -296,11 +296,11 @@ export default async function AboutPage({
                   width: { xs: "100%", sm: "auto" },
                   maxWidth: 360,
                   color: palette.white,
-                  borderColor: "rgba(255,255,255,0.28)",
+                  borderColor: "rgba(255, 255, 255,0.28)",
                   "@media (hover: hover)": {
                     "&:hover": {
                       borderColor: palette.white,
-                      backgroundColor: "rgba(255,255,255,0.08)",
+                      backgroundColor: "rgba(255, 255, 255,0.08)",
                     },
                   },
                 }}
